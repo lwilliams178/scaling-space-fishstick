@@ -1,0 +1,13 @@
+img {
+  width: 300px;
+  height: 200px;
+}
+
+a:link, a:visited {
+  background-color: #f44336;
+  color: rgb(161, 245, 167);
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
